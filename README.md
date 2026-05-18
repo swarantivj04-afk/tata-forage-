@@ -1,6 +1,6 @@
-# 📊 TATA Forage Data Visualization Virtual Internship
+#  TATA Forage Data Visualization Virtual Internship
 
-## 🏢 Overview
+##  Overview
 
 Completed a virtual internship simulation with **Tata Consultancy Services (TCS)** focused on **data visualization and business insights**.
 
@@ -10,7 +10,7 @@ Completed a virtual internship simulation with **Tata Consultancy Services (TCS)
 
 ---
 
-## 📌 Problem Statement
+##  Problem Statement
 
 The objective of this project is to:
 
@@ -22,7 +22,7 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 
 ---
 
-## 🗂️ Dataset Overview
+##  Dataset Overview
 
 * **Source:** Online Retail Dataset
 * **Records:** 541,910
@@ -38,13 +38,13 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 * **Power BI**
 
 ---
 
-## 🧹 Data Cleaning & Preparation
+##  Data Cleaning & Preparation
 
 * Removed duplicate and missing values
 * Filtered out:
@@ -60,7 +60,7 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 
 ---
 
-## 🔍 Key Analysis Questions
+##  Key Analysis Questions
 
 * Which products drive the **highest revenue and growth**?
 * Which products are **top and low performers**?
@@ -71,21 +71,21 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 
-### 🏆 Hero Products (Top Revenue Drivers)
-
+### Hero Products (Top Revenue Drivers)
+ 
 * DOTCOM POSTAGE
 * REGENCY CAKESTAND 3 TIER
-* PAPER CRAFT, LITTLE BIRDIE ⭐ (Top performer)
+* PAPER CRAFT, LITTLE BIRDIE  (Top performer)
 * WHITE HANGING HEART T-LIGHT HOLDER
 * PARTY BUNTING
 
-➡️ Revenue is concentrated among a few products → **high performance but dependency risk**
+ Revenue is concentrated among a few products → **high performance but dependency risk**
 
 ---
 
-### 📉 Most & Least Contributors
+###  Most & Least Contributors
 
 * High revenue driven by **decor & craft products**
 * Low-performing products include:
@@ -94,25 +94,25 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
   * DUSTY PINK CHRISTMAS TREE
   * CAPIZ CHANDELIER
 
-➡️ These may require **repositioning or discontinuation**
+ These may require **repositioning or discontinuation**
 
 ---
 
-### 🌍 Regional Performance
+###  Regional Performance
 
 * 🇬🇧 United Kingdom is the **strongest market**
 
   * High order volume
   * Strong repeat purchases
 
-➡️ Opportunity:
+ Opportunity:
 
 * Upsell premium products in UK
 * Expand in emerging international markets
 
 ---
 
-### 🔁 Customer Behavior Insights (CMO View)
+###  Customer Behavior Insights (CMO View)
 
 **Top Repeat Purchase Products:**
 
@@ -121,25 +121,25 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 * WORLD WAR 2 GLIDERS
 * JUMBO BAG RED RETROSPOT
 
-➡️ Ideal for:
+ Ideal for:
 
 * Loyalty programs
 * Bundled offers
 
 ---
 
-### 👤 Top Customer
+###  Top Customer
 
 * **Customer ID: 14646**
 * Revenue Contribution: **$280K+**
 
-➡️ Represents a **high lifetime value customer**
+ Represents a **high lifetime value customer**
 
 ---
 
-## 📊 Visualizations Created
+##  Visualizations Created
 
-### 📅 Visual 1: Revenue Time Series (2011)
+###  Visual 1: Revenue Time Series (2011)
 
 * Monthly revenue trends
 * Helps identify **seasonality patterns**
@@ -147,28 +147,28 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 
 ---
 
-### 🌍 Visual 2: Top 10 Countries (Excluding UK)
+###  Visual 2: Top 10 Countries (Excluding UK)
 
 * Revenue + Quantity sold
 * Focus on **international markets**
 
 ---
 
-### 👥 Visual 3: Top 10 Customers
+###  Visual 3: Top 10 Customers
 
 * Ranked by revenue (descending)
 * Identifies **high-value customers for retention**
 
 ---
 
-### 🗺️ Visual 4: Regional Demand Analysis
+###  Visual 4: Regional Demand Analysis
 
 * Demand across countries (excluding UK)
 * Helps in **expansion strategy planning**
 
 ---
 
-## 💼 Business Recommendations
+##  Business Recommendations
 
 * Increase inventory for **high-performing products**
 
@@ -183,11 +183,11 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
   * Remove low-performing SKUs
   * Promote high-repeat products
 
-➡️ Retaining customers is more cost-effective than acquisition
+ Retaining customers is more cost-effective than acquisition
 
 ---
 
-## ⚠️ Challenges Faced
+##  Challenges Faced
 
 * Missing customer IDs
 * Duplicate transactions
@@ -197,7 +197,7 @@ This enables businesses to improve **sales strategies, marketing efforts, and cu
 
 ---
 
-## 🚀 Conclusion
+##  Conclusion
 
 This project demonstrates how **data visualization** can:
 
@@ -207,7 +207,7 @@ This project demonstrates how **data visualization** can:
 
 ---
 
-## 📌 Key Learnings
+##  Key Learnings
 
 * Business storytelling with data
 * Executive-focused dashboard design
